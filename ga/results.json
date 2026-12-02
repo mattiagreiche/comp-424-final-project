@@ -1,0 +1,3638 @@
+{
+ "config": {
+  "pop": 8,
+  "gens": 3,
+  "seeds": 4,
+  "opponents": "greedy,champion",
+  "elite": 2,
+  "tournament": 3,
+  "mut_rate": 0.25,
+  "mut_scale": 0.15,
+  "time_limit": 0.1,
+  "max_depth": null,
+  "workers": 15,
+  "agent": "agents.timmy_agent:StudentAgent",
+  "results": "D:\\School\\COMP424\\final_project\\comp-424-final-project\\ga\\results.json",
+  "resume": false,
+  "check": 0,
+  "rng_seed": null
+ },
+ "tunable": [
+  "LINE1",
+  "LINE2",
+  "LINE3",
+  "THREAT",
+  "FORK",
+  "TEMPO",
+  "SECURE",
+  "VULNERABLE",
+  "PIN",
+  "REINFORCED",
+  "BURIED",
+  "POSITION",
+  "RESERVE_L",
+  "RESERVE_M"
+ ],
+ "base_weights": {
+  "WIN": 100000,
+  "LOSS": -100000,
+  "LINE1": 1.0,
+  "LINE2": 5.0,
+  "LINE3": 20.0,
+  "THREAT": 50.0,
+  "FORK": 150.0,
+  "TEMPO": 400.0,
+  "SECURE": 4.0,
+  "VULNERABLE": -2.0,
+  "PIN": -15.0,
+  "REINFORCED": 3.0,
+  "BURIED": 2.0,
+  "POSITION": 0.5,
+  "RESERVE_L": 4.0,
+  "RESERVE_M": 1.5
+ },
+ "generations": [
+  {
+   "gen": 0,
+   "best_fitness": 0.8125,
+   "mean_fitness": 0.66796875,
+   "seeds": [
+    717614,
+    660666,
+    942132,
+    40391
+   ],
+   "slowest_move": 0.802477799996268,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.482,
+    "LINE2": 6.971,
+    "LINE3": 40.237,
+    "THREAT": 238.321,
+    "FORK": 200.493,
+    "TEMPO": 238.447,
+    "SECURE": 8.339,
+    "VULNERABLE": -21.205,
+    "PIN": -13.538,
+    "REINFORCED": 19.316,
+    "BURIED": 16.454,
+    "POSITION": 3.675,
+    "RESERVE_L": 16.62,
+    "RESERVE_M": 10.52
+   },
+   "population": [
+    {
+     "fitness": 0.8125,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.339,
+      "VULNERABLE": -21.205,
+      "PIN": -13.538,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.75,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 5.0,
+      "LINE3": 20.0,
+      "THREAT": 50.0,
+      "FORK": 150.0,
+      "TEMPO": 400.0,
+      "SECURE": 4.0,
+      "VULNERABLE": -2.0,
+      "PIN": -15.0,
+      "REINFORCED": 3.0,
+      "BURIED": 2.0,
+      "POSITION": 0.5,
+      "RESERVE_L": 4.0,
+      "RESERVE_M": 1.5
+     }
+    },
+    {
+     "fitness": 0.71875,
+     "weights": {
+      "LINE1": 6.776,
+      "LINE2": 15.456,
+      "LINE3": 35.948,
+      "THREAT": 164.566,
+      "FORK": 275.681,
+      "TEMPO": 288.345,
+      "SECURE": 20.165,
+      "VULNERABLE": -18.414,
+      "PIN": -89.387,
+      "REINFORCED": 27.297,
+      "BURIED": 10.463,
+      "POSITION": 3.787,
+      "RESERVE_L": 6.447,
+      "RESERVE_M": 13.181
+     }
+    },
+    {
+     "fitness": 0.6875,
+     "weights": {
+      "LINE1": 0.82,
+      "LINE2": 23.377,
+      "LINE3": 70.848,
+      "THREAT": 171.977,
+      "FORK": 218.754,
+      "TEMPO": 819.66,
+      "SECURE": 6.125,
+      "VULNERABLE": -19.848,
+      "PIN": -70.058,
+      "REINFORCED": 15.754,
+      "BURIED": 12.879,
+      "POSITION": 2.508,
+      "RESERVE_L": 27.514,
+      "RESERVE_M": 4.833
+     }
+    },
+    {
+     "fitness": 0.65625,
+     "weights": {
+      "LINE1": 6.754,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 251.714,
+      "FORK": 1.322,
+      "TEMPO": 664.697,
+      "SECURE": 5.979,
+      "VULNERABLE": -25.241,
+      "PIN": -89.602,
+      "REINFORCED": 18.704,
+      "BURIED": 15.633,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.872,
+      "RESERVE_M": 2.83
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.901,
+      "LINE2": 37.273,
+      "LINE3": 81.317,
+      "THREAT": 167.441,
+      "FORK": 443.644,
+      "TEMPO": 21.571,
+      "SECURE": 19.941,
+      "VULNERABLE": -27.842,
+      "PIN": -87.885,
+      "REINFORCED": 26.855,
+      "BURIED": 2.201,
+      "POSITION": 1.683,
+      "RESERVE_L": 19.514,
+      "RESERVE_M": 7.167
+     }
+    },
+    {
+     "fitness": 0.59375,
+     "weights": {
+      "LINE1": 5.983,
+      "LINE2": 10.353,
+      "LINE3": 69.18,
+      "THREAT": 208.773,
+      "FORK": 581.264,
+      "TEMPO": 1470.256,
+      "SECURE": 22.226,
+      "VULNERABLE": -20.624,
+      "PIN": -10.792,
+      "REINFORCED": 28.523,
+      "BURIED": 17.896,
+      "POSITION": 3.102,
+      "RESERVE_L": 25.295,
+      "RESERVE_M": 7.476
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 8.409,
+      "LINE2": 33.213,
+      "LINE3": 12.143,
+      "THREAT": 14.985,
+      "FORK": 153.627,
+      "TEMPO": 21.422,
+      "SECURE": 23.777,
+      "VULNERABLE": -25.406,
+      "PIN": -59.821,
+      "REINFORCED": 22.74,
+      "BURIED": 6.971,
+      "POSITION": 4.179,
+      "RESERVE_L": 8.215,
+      "RESERVE_M": 12.972
+     }
+    }
+   ]
+  },
+  {
+   "gen": 1,
+   "best_fitness": 0.78125,
+   "mean_fitness": 0.73828125,
+   "seeds": [
+    35011,
+    243066,
+    755650,
+    219740
+   ],
+   "slowest_move": 0.40693529999407474,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 1.0,
+    "LINE2": 5.0,
+    "LINE3": 20.0,
+    "THREAT": 50.0,
+    "FORK": 150.0,
+    "TEMPO": 400.0,
+    "SECURE": 4.0,
+    "VULNERABLE": -2.0,
+    "PIN": -15.0,
+    "REINFORCED": 3.0,
+    "BURIED": 2.0,
+    "POSITION": 0.5,
+    "RESERVE_L": 4.0,
+    "RESERVE_M": 1.5
+   },
+   "population": [
+    {
+     "fitness": 0.78125,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 5.0,
+      "LINE3": 20.0,
+      "THREAT": 50.0,
+      "FORK": 150.0,
+      "TEMPO": 400.0,
+      "SECURE": 4.0,
+      "VULNERABLE": -2.0,
+      "PIN": -15.0,
+      "REINFORCED": 3.0,
+      "BURIED": 2.0,
+      "POSITION": 0.5,
+      "RESERVE_L": 4.0,
+      "RESERVE_M": 1.5
+     }
+    },
+    {
+     "fitness": 0.75,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.75,
+     "weights": {
+      "LINE1": 6.776,
+      "LINE2": 16.284,
+      "LINE3": 46.816,
+      "THREAT": 169.923,
+      "FORK": 223.95,
+      "TEMPO": 665.376,
+      "SECURE": 20.165,
+      "VULNERABLE": -14.567,
+      "PIN": -89.387,
+      "REINFORCED": 16.687,
+      "BURIED": 11.616,
+      "POSITION": 3.787,
+      "RESERVE_L": 24.819,
+      "RESERVE_M": 4.833
+     }
+    },
+    {
+     "fitness": 0.75,
+     "weights": {
+      "LINE1": 0.892,
+      "LINE2": 5.593,
+      "LINE3": 23.628,
+      "THREAT": 238.321,
+      "FORK": 114.481,
+      "TEMPO": 602.817,
+      "SECURE": 2.556,
+      "VULNERABLE": -2.0,
+      "PIN": -13.538,
+      "REINFORCED": 3.0,
+      "BURIED": 1.469,
+      "POSITION": 3.196,
+      "RESERVE_L": 12.248,
+      "RESERVE_M": 2.638
+     }
+    },
+    {
+     "fitness": 0.71875,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.339,
+      "VULNERABLE": -21.205,
+      "PIN": -13.538,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.71875,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 5.1,
+      "LINE3": 31.584,
+      "THREAT": 50.0,
+      "FORK": 152.58,
+      "TEMPO": 410.118,
+      "SECURE": 7.479,
+      "VULNERABLE": -2.0,
+      "PIN": -15.0,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 0.884,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 1.5
+     }
+    },
+    {
+     "fitness": 0.71875,
+     "weights": {
+      "LINE1": 2.526,
+      "LINE2": 22.66,
+      "LINE3": 51.442,
+      "THREAT": 0.0,
+      "FORK": 150.0,
+      "TEMPO": 749.897,
+      "SECURE": 6.029,
+      "VULNERABLE": -19.848,
+      "PIN": -55.669,
+      "REINFORCED": 7.838,
+      "BURIED": 0.0,
+      "POSITION": 2.43,
+      "RESERVE_L": 5.785,
+      "RESERVE_M": 0.0
+     }
+    },
+    {
+     "fitness": 0.71875,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.556,
+      "VULNERABLE": -14.969,
+      "PIN": -13.538,
+      "REINFORCED": 14.934,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "best_fitness": 0.625,
+   "mean_fitness": 0.4609375,
+   "seeds": [
+    526889,
+    549604,
+    984297,
+    37248
+   ],
+   "slowest_move": 0.4222532000000001,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 1.24,
+    "LINE2": 25.614,
+    "LINE3": 51.776,
+    "THREAT": 238.861,
+    "FORK": 200.493,
+    "TEMPO": 1067.983,
+    "SECURE": 8.539,
+    "VULNERABLE": -21.205,
+    "PIN": -89.602,
+    "REINFORCED": 16.981,
+    "BURIED": 16.338,
+    "POSITION": 3.996,
+    "RESERVE_L": 27.121,
+    "RESERVE_M": 11.427
+   },
+   "population": [
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.339,
+      "VULNERABLE": -21.205,
+      "PIN": -13.538,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.556,
+      "VULNERABLE": -14.969,
+      "PIN": -13.538,
+      "REINFORCED": 14.934,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 5.0,
+      "LINE3": 20.0,
+      "THREAT": 50.0,
+      "FORK": 150.0,
+      "TEMPO": 400.0,
+      "SECURE": 4.0,
+      "VULNERABLE": -2.0,
+      "PIN": -15.0,
+      "REINFORCED": 3.0,
+      "BURIED": 2.0,
+      "POSITION": 0.5,
+      "RESERVE_L": 4.0,
+      "RESERVE_M": 1.5
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 5.1,
+      "LINE3": 31.584,
+      "THREAT": 50.0,
+      "FORK": 152.58,
+      "TEMPO": 410.118,
+      "SECURE": 7.479,
+      "VULNERABLE": -2.0,
+      "PIN": -15.0,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 0.884,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 1.5
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 2.526,
+      "LINE2": 22.66,
+      "LINE3": 51.442,
+      "THREAT": 0.0,
+      "FORK": 150.0,
+      "TEMPO": 749.897,
+      "SECURE": 6.029,
+      "VULNERABLE": -19.848,
+      "PIN": -55.669,
+      "REINFORCED": 7.838,
+      "BURIED": 0.0,
+      "POSITION": 2.43,
+      "RESERVE_L": 5.785,
+      "RESERVE_M": 0.0
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 6.776,
+      "LINE2": 16.284,
+      "LINE3": 46.816,
+      "THREAT": 169.923,
+      "FORK": 223.95,
+      "TEMPO": 665.376,
+      "SECURE": 20.165,
+      "VULNERABLE": -14.567,
+      "PIN": -89.387,
+      "REINFORCED": 16.687,
+      "BURIED": 11.616,
+      "POSITION": 3.787,
+      "RESERVE_L": 24.819,
+      "RESERVE_M": 4.833
+     }
+    },
+    {
+     "fitness": 0.25,
+     "weights": {
+      "LINE1": 0.892,
+      "LINE2": 5.593,
+      "LINE3": 23.628,
+      "THREAT": 238.321,
+      "FORK": 114.481,
+      "TEMPO": 602.817,
+      "SECURE": 2.556,
+      "VULNERABLE": -2.0,
+      "PIN": -13.538,
+      "REINFORCED": 3.0,
+      "BURIED": 1.469,
+      "POSITION": 3.196,
+      "RESERVE_L": 12.248,
+      "RESERVE_M": 2.638
+     }
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "best_fitness": 0.5625,
+   "mean_fitness": 0.44921875,
+   "seeds": [
+    867249,
+    535728,
+    880027,
+    750935
+   ],
+   "slowest_move": 0.2579634999999598,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 1.24,
+    "LINE2": 25.614,
+    "LINE3": 51.776,
+    "THREAT": 238.861,
+    "FORK": 200.493,
+    "TEMPO": 1067.983,
+    "SECURE": 8.539,
+    "VULNERABLE": -21.205,
+    "PIN": -89.602,
+    "REINFORCED": 16.981,
+    "BURIED": 16.338,
+    "POSITION": 3.996,
+    "RESERVE_L": 27.121,
+    "RESERVE_M": 11.427
+   },
+   "population": [
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 5.165,
+      "LINE3": 51.776,
+      "THREAT": 261.038,
+      "FORK": 200.493,
+      "TEMPO": 952.246,
+      "SECURE": 0.316,
+      "VULNERABLE": -14.969,
+      "PIN": -89.602,
+      "REINFORCED": 16.413,
+      "BURIED": 20.0,
+      "POSITION": 3.625,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.038
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 2.156,
+      "LINE2": 13.142,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 131.567,
+      "TEMPO": 965.477,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -46.385,
+      "REINFORCED": 16.717,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 52.832,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -72.852,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.837
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.843,
+      "LINE2": 25.614,
+      "LINE3": 72.922,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -28.558,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 17.189,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 10.284
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 25.614,
+      "LINE3": 40.237,
+      "THREAT": 238.65,
+      "FORK": 320.846,
+      "TEMPO": 1067.983,
+      "SECURE": 8.556,
+      "VULNERABLE": -25.004,
+      "PIN": -89.602,
+      "REINFORCED": 16.092,
+      "BURIED": 16.384,
+      "POSITION": 3.996,
+      "RESERVE_L": 20.163,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 12.933,
+      "LINE3": 51.442,
+      "THREAT": 103.878,
+      "FORK": 150.0,
+      "TEMPO": 512.739,
+      "SECURE": 0.0,
+      "VULNERABLE": -2.0,
+      "PIN": -55.669,
+      "REINFORCED": 16.011,
+      "BURIED": 1.495,
+      "POSITION": 1.973,
+      "RESERVE_L": 5.115,
+      "RESERVE_M": 0.0
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 244.269,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 9.483,
+      "VULNERABLE": -20.853,
+      "PIN": -13.538,
+      "REINFORCED": 18.256,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 24.386,
+      "THREAT": 210.544,
+      "FORK": 158.455,
+      "TEMPO": 677.039,
+      "SECURE": 4.0,
+      "VULNERABLE": -21.205,
+      "PIN": -15.0,
+      "REINFORCED": 3.428,
+      "BURIED": 10.07,
+      "POSITION": 0.824,
+      "RESERVE_L": 4.0,
+      "RESERVE_M": 7.866
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 2.064,
+      "LINE2": 24.542,
+      "LINE3": 51.678,
+      "THREAT": 148.175,
+      "FORK": 165.438,
+      "TEMPO": 1620.998,
+      "SECURE": 10.719,
+      "VULNERABLE": -14.667,
+      "PIN": -77.302,
+      "REINFORCED": 7.838,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 5.957,
+      "RESERVE_M": 10.814
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.538,
+      "LINE2": 10.537,
+      "LINE3": 51.776,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 485.143,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -83.794,
+      "REINFORCED": 15.067,
+      "BURIED": 16.454,
+      "POSITION": 3.811,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.169
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 2.5,
+      "LINE2": 22.66,
+      "LINE3": 42.326,
+      "THREAT": 0.0,
+      "FORK": 150.0,
+      "TEMPO": 621.147,
+      "SECURE": 6.029,
+      "VULNERABLE": -20.185,
+      "PIN": -13.538,
+      "REINFORCED": 6.371,
+      "BURIED": 16.453,
+      "POSITION": 2.522,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 13.535
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 18.792,
+      "THREAT": 228.252,
+      "FORK": 229.531,
+      "TEMPO": 238.447,
+      "SECURE": 8.556,
+      "VULNERABLE": -21.205,
+      "PIN": -13.538,
+      "REINFORCED": 14.934,
+      "BURIED": 13.325,
+      "POSITION": 3.563,
+      "RESERVE_L": 14.675,
+      "RESERVE_M": 8.671
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 6.971,
+      "LINE3": 34.442,
+      "THREAT": 190.037,
+      "FORK": 360.06,
+      "TEMPO": 238.447,
+      "SECURE": 8.504,
+      "VULNERABLE": -14.969,
+      "PIN": -18.682,
+      "REINFORCED": 18.235,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 17.846,
+      "RESERVE_M": 10.52
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 2.526,
+      "LINE2": 22.66,
+      "LINE3": 51.442,
+      "THREAT": 0.0,
+      "FORK": 108.266,
+      "TEMPO": 787.658,
+      "SECURE": 6.029,
+      "VULNERABLE": -23.205,
+      "PIN": -50.336,
+      "REINFORCED": 12.336,
+      "BURIED": 0.0,
+      "POSITION": 3.176,
+      "RESERVE_L": 24.995,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 6.971,
+      "LINE3": 40.237,
+      "THREAT": 238.321,
+      "FORK": 200.493,
+      "TEMPO": 238.447,
+      "SECURE": 8.339,
+      "VULNERABLE": -21.205,
+      "PIN": -13.538,
+      "REINFORCED": 19.316,
+      "BURIED": 16.454,
+      "POSITION": 3.675,
+      "RESERVE_L": 16.62,
+      "RESERVE_M": 10.52
+     }
+    }
+   ]
+  },
+  {
+   "gen": 4,
+   "best_fitness": 0.625,
+   "mean_fitness": 0.50390625,
+   "seeds": [
+    697696,
+    557862,
+    555216,
+    264800
+   ],
+   "slowest_move": 0.29426150000006146,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.0,
+    "LINE2": 13.142,
+    "LINE3": 41.006,
+    "THREAT": 234.692,
+    "FORK": 131.567,
+    "TEMPO": 965.477,
+    "SECURE": 8.539,
+    "VULNERABLE": -16.951,
+    "PIN": -42.666,
+    "REINFORCED": 16.717,
+    "BURIED": 16.404,
+    "POSITION": 3.765,
+    "RESERVE_L": 29.399,
+    "RESERVE_M": 11.427
+   },
+   "population": [
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 13.142,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 131.567,
+      "TEMPO": 965.477,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 16.717,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.843,
+      "LINE2": 12.559,
+      "LINE3": 72.922,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -28.558,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 17.189,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 10.284
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 1.498,
+      "LINE2": 13.142,
+      "LINE3": 40.87,
+      "THREAT": 244.269,
+      "FORK": 125.521,
+      "TEMPO": 699.97,
+      "SECURE": 8.827,
+      "VULNERABLE": -16.951,
+      "PIN": -24.636,
+      "REINFORCED": 18.256,
+      "BURIED": 16.444,
+      "POSITION": 3.699,
+      "RESERVE_L": 28.37,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 15.951,
+      "LINE3": 54.418,
+      "THREAT": 112.742,
+      "FORK": 150.0,
+      "TEMPO": 512.739,
+      "SECURE": 4.956,
+      "VULNERABLE": -21.205,
+      "PIN": -74.991,
+      "REINFORCED": 16.33,
+      "BURIED": 9.513,
+      "POSITION": 2.517,
+      "RESERVE_L": 22.527,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -78.669,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 10.304
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.183,
+      "LINE2": 24.107,
+      "LINE3": 40.284,
+      "THREAT": 237.366,
+      "FORK": 173.858,
+      "TEMPO": 1521.606,
+      "SECURE": 10.485,
+      "VULNERABLE": -16.951,
+      "PIN": -89.602,
+      "REINFORCED": 16.514,
+      "BURIED": 18.857,
+      "POSITION": 3.839,
+      "RESERVE_L": 20.163,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 12.933,
+      "LINE3": 52.832,
+      "THREAT": 206.343,
+      "FORK": 150.0,
+      "TEMPO": 893.924,
+      "SECURE": 4.689,
+      "VULNERABLE": -5.837,
+      "PIN": -58.555,
+      "REINFORCED": 16.64,
+      "BURIED": 12.827,
+      "POSITION": 1.933,
+      "RESERVE_L": 18.79,
+      "RESERVE_M": 11.837
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 5.165,
+      "LINE3": 51.776,
+      "THREAT": 261.038,
+      "FORK": 200.493,
+      "TEMPO": 952.246,
+      "SECURE": 0.316,
+      "VULNERABLE": -14.969,
+      "PIN": -89.602,
+      "REINFORCED": 16.413,
+      "BURIED": 20.0,
+      "POSITION": 3.625,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.038
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 12.85,
+      "LINE3": 51.442,
+      "THREAT": 103.878,
+      "FORK": 351.93,
+      "TEMPO": 506.916,
+      "SECURE": 0.0,
+      "VULNERABLE": -14.969,
+      "PIN": -51.196,
+      "REINFORCED": 23.647,
+      "BURIED": 12.373,
+      "POSITION": 1.973,
+      "RESERVE_L": 17.846,
+      "RESERVE_M": 5.395
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.24,
+      "LINE2": 25.614,
+      "LINE3": 51.776,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -21.205,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 16.338,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 2.064,
+      "LINE2": 27.096,
+      "LINE3": 29.798,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1212.982,
+      "SECURE": 8.743,
+      "VULNERABLE": -14.667,
+      "PIN": -82.318,
+      "REINFORCED": 13.429,
+      "BURIED": 16.338,
+      "POSITION": 3.383,
+      "RESERVE_L": 23.871,
+      "RESERVE_M": 9.47
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.0,
+      "LINE2": 10.337,
+      "LINE3": 51.776,
+      "THREAT": 261.038,
+      "FORK": 179.351,
+      "TEMPO": 952.246,
+      "SECURE": 0.289,
+      "VULNERABLE": -14.62,
+      "PIN": -55.669,
+      "REINFORCED": 16.176,
+      "BURIED": 13.843,
+      "POSITION": 2.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 2.031
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.093,
+      "LINE2": 20.545,
+      "LINE3": 35.041,
+      "THREAT": 157.024,
+      "FORK": 181.736,
+      "TEMPO": 0.0,
+      "SECURE": 10.397,
+      "VULNERABLE": -23.016,
+      "PIN": -13.754,
+      "REINFORCED": 11.572,
+      "BURIED": 13.325,
+      "POSITION": 3.97,
+      "RESERVE_L": 14.675,
+      "RESERVE_M": 10.43
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.533,
+      "LINE2": 25.614,
+      "LINE3": 72.922,
+      "THREAT": 300.0,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 5.112,
+      "VULNERABLE": -27.541,
+      "PIN": -89.602,
+      "REINFORCED": 16.092,
+      "BURIED": 17.189,
+      "POSITION": 3.996,
+      "RESERVE_L": 20.163,
+      "RESERVE_M": 10.351
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 2.028,
+      "LINE2": 27.431,
+      "LINE3": 57.888,
+      "THREAT": 136.874,
+      "FORK": 145.814,
+      "TEMPO": 1377.616,
+      "SECURE": 2.772,
+      "VULNERABLE": -11.57,
+      "PIN": -47.568,
+      "REINFORCED": 16.033,
+      "BURIED": 15.073,
+      "POSITION": 1.874,
+      "RESERVE_L": 5.115,
+      "RESERVE_M": 9.396
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.482,
+      "LINE2": 25.614,
+      "LINE3": 67.768,
+      "THREAT": 254.52,
+      "FORK": 200.493,
+      "TEMPO": 1139.622,
+      "SECURE": 7.335,
+      "VULNERABLE": -21.205,
+      "PIN": -85.679,
+      "REINFORCED": 16.981,
+      "BURIED": 17.587,
+      "POSITION": 3.625,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    }
+   ]
+  },
+  {
+   "gen": 5,
+   "best_fitness": 0.625,
+   "mean_fitness": 0.5390625,
+   "seeds": [
+    862519,
+    4455,
+    830415,
+    895120
+   ],
+   "slowest_move": 0.2525066999999126,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.0,
+    "LINE2": 4.776,
+    "LINE3": 41.006,
+    "THREAT": 234.692,
+    "FORK": 120.097,
+    "TEMPO": 1447.635,
+    "SECURE": 8.539,
+    "VULNERABLE": -16.951,
+    "PIN": -42.666,
+    "REINFORCED": 15.906,
+    "BURIED": 16.404,
+    "POSITION": 3.765,
+    "RESERVE_L": 29.399,
+    "RESERVE_M": 11.427
+   },
+   "population": [
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 120.097,
+      "TEMPO": 1447.635,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.906,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.059,
+      "LINE2": 13.142,
+      "LINE3": 40.284,
+      "THREAT": 236.448,
+      "FORK": 126.28,
+      "TEMPO": 1420.793,
+      "SECURE": 7.985,
+      "VULNERABLE": -22.169,
+      "PIN": -42.666,
+      "REINFORCED": 16.694,
+      "BURIED": 13.246,
+      "POSITION": 3.839,
+      "RESERVE_L": 22.269,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 13.142,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 131.567,
+      "TEMPO": 965.477,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 16.717,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.843,
+      "LINE2": 8.012,
+      "LINE3": 72.386,
+      "THREAT": 238.861,
+      "FORK": 196.076,
+      "TEMPO": 1332.257,
+      "SECURE": 8.539,
+      "VULNERABLE": -28.558,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 17.189,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 10.284
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.768,
+      "LINE2": 16.985,
+      "LINE3": 51.71,
+      "THREAT": 217.494,
+      "FORK": 150.0,
+      "TEMPO": 1521.606,
+      "SECURE": 10.485,
+      "VULNERABLE": -16.951,
+      "PIN": -62.738,
+      "REINFORCED": 16.245,
+      "BURIED": 13.261,
+      "POSITION": 3.839,
+      "RESERVE_L": 20.163,
+      "RESERVE_M": 11.837
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 23.04,
+      "LINE3": 40.302,
+      "THREAT": 234.692,
+      "FORK": 148.902,
+      "TEMPO": 1632.774,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 10.665,
+      "BURIED": 17.315,
+      "POSITION": 3.839,
+      "RESERVE_L": 20.163,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.591,
+      "LINE2": 19.938,
+      "LINE3": 40.438,
+      "THREAT": 158.629,
+      "FORK": 160.451,
+      "TEMPO": 956.993,
+      "SECURE": 10.485,
+      "VULNERABLE": -16.951,
+      "PIN": -69.537,
+      "REINFORCED": 23.998,
+      "BURIED": 18.857,
+      "POSITION": 3.699,
+      "RESERVE_L": 23.853,
+      "RESERVE_M": 12.017
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.28,
+      "LINE2": 17.0,
+      "LINE3": 42.289,
+      "THREAT": 238.797,
+      "FORK": 180.25,
+      "TEMPO": 1854.428,
+      "SECURE": 10.485,
+      "VULNERABLE": -25.97,
+      "PIN": -92.343,
+      "REINFORCED": 16.61,
+      "BURIED": 17.84,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 13.789
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 13.142,
+      "LINE3": 44.501,
+      "THREAT": 155.132,
+      "FORK": 131.567,
+      "TEMPO": 965.477,
+      "SECURE": 4.956,
+      "VULNERABLE": -17.755,
+      "PIN": -69.938,
+      "REINFORCED": 12.899,
+      "BURIED": 11.038,
+      "POSITION": 3.576,
+      "RESERVE_L": 22.527,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 14.814,
+      "LINE3": 49.674,
+      "THREAT": 206.343,
+      "FORK": 150.0,
+      "TEMPO": 465.839,
+      "SECURE": 10.985,
+      "VULNERABLE": -5.837,
+      "PIN": -74.991,
+      "REINFORCED": 16.64,
+      "BURIED": 9.529,
+      "POSITION": 1.933,
+      "RESERVE_L": 18.79,
+      "RESERVE_M": 10.907
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 6.987,
+      "LINE3": 41.006,
+      "THREAT": 242.563,
+      "FORK": 251.451,
+      "TEMPO": 952.246,
+      "SECURE": 1.706,
+      "VULNERABLE": -14.397,
+      "PIN": -34.741,
+      "REINFORCED": 16.413,
+      "BURIED": 20.0,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 12.265
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.843,
+      "LINE2": 12.559,
+      "LINE3": 72.922,
+      "THREAT": 238.861,
+      "FORK": 200.493,
+      "TEMPO": 1067.983,
+      "SECURE": 8.539,
+      "VULNERABLE": -28.558,
+      "PIN": -89.602,
+      "REINFORCED": 16.981,
+      "BURIED": 17.189,
+      "POSITION": 3.996,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 10.284
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.498,
+      "LINE2": 14.591,
+      "LINE3": 24.13,
+      "THREAT": 112.742,
+      "FORK": 150.0,
+      "TEMPO": 559.022,
+      "SECURE": 9.335,
+      "VULNERABLE": -17.348,
+      "PIN": -74.991,
+      "REINFORCED": 17.343,
+      "BURIED": 10.473,
+      "POSITION": 2.354,
+      "RESERVE_L": 28.37,
+      "RESERVE_M": 10.125
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.084,
+      "LINE2": 13.142,
+      "LINE3": 51.24,
+      "THREAT": 257.086,
+      "FORK": 224.952,
+      "TEMPO": 1210.496,
+      "SECURE": 1.905,
+      "VULNERABLE": -19.582,
+      "PIN": -89.602,
+      "REINFORCED": 16.413,
+      "BURIED": 20.0,
+      "POSITION": 3.651,
+      "RESERVE_L": 27.789,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.226,
+      "LINE2": 13.107,
+      "LINE3": 41.006,
+      "THREAT": 159.716,
+      "FORK": 351.93,
+      "TEMPO": 925.883,
+      "SECURE": 4.856,
+      "VULNERABLE": -14.969,
+      "PIN": -46.646,
+      "REINFORCED": 30.0,
+      "BURIED": 11.092,
+      "POSITION": 2.674,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 11.576
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 0.0,
+      "LINE3": 43.548,
+      "THREAT": 209.368,
+      "FORK": 131.567,
+      "TEMPO": 1487.072,
+      "SECURE": 7.632,
+      "VULNERABLE": -11.904,
+      "PIN": -42.666,
+      "REINFORCED": 16.684,
+      "BURIED": 14.355,
+      "POSITION": 1.933,
+      "RESERVE_L": 29.202,
+      "RESERVE_M": 12.564
+     }
+    }
+   ]
+  },
+  {
+   "gen": 6,
+   "best_fitness": 0.5625,
+   "mean_fitness": 0.4453125,
+   "seeds": [
+    380462,
+    505106,
+    388975,
+    156107
+   ],
+   "slowest_move": 0.24298930000009022,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.059,
+    "LINE2": 9.73,
+    "LINE3": 17.533,
+    "THREAT": 234.723,
+    "FORK": 120.097,
+    "TEMPO": 1439.974,
+    "SECURE": 7.985,
+    "VULNERABLE": -22.169,
+    "PIN": -42.666,
+    "REINFORCED": 16.694,
+    "BURIED": 12.988,
+    "POSITION": 3.782,
+    "RESERVE_L": 29.399,
+    "RESERVE_M": 11.427
+   },
+   "population": [
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.059,
+      "LINE2": 9.73,
+      "LINE3": 17.533,
+      "THREAT": 234.723,
+      "FORK": 120.097,
+      "TEMPO": 1439.974,
+      "SECURE": 7.985,
+      "VULNERABLE": -22.169,
+      "PIN": -42.666,
+      "REINFORCED": 16.694,
+      "BURIED": 12.988,
+      "POSITION": 3.782,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 120.097,
+      "TEMPO": 1447.635,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.906,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 18.814,
+      "LINE3": 48.675,
+      "THREAT": 206.343,
+      "FORK": 238.526,
+      "TEMPO": 1671.922,
+      "SECURE": 13.313,
+      "VULNERABLE": -20.84,
+      "PIN": -74.991,
+      "REINFORCED": 16.638,
+      "BURIED": 10.704,
+      "POSITION": 3.996,
+      "RESERVE_L": 25.577,
+      "RESERVE_M": 12.399
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.777,
+      "LINE2": 13.142,
+      "LINE3": 39.487,
+      "THREAT": 234.692,
+      "FORK": 131.567,
+      "TEMPO": 965.477,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 16.295,
+      "BURIED": 16.404,
+      "POSITION": 3.334,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 12.464
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 120.097,
+      "TEMPO": 1447.635,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 18.306,
+      "BURIED": 16.404,
+      "POSITION": 3.813,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 12.185,
+      "LINE3": 40.302,
+      "THREAT": 193.657,
+      "FORK": 164.253,
+      "TEMPO": 1097.242,
+      "SECURE": 2.096,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.32,
+      "BURIED": 18.323,
+      "POSITION": 3.219,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 12.867
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.105,
+      "LINE2": 14.96,
+      "LINE3": 41.38,
+      "THREAT": 238.344,
+      "FORK": 283.585,
+      "TEMPO": 1210.236,
+      "SECURE": 8.539,
+      "VULNERABLE": -20.839,
+      "PIN": -76.566,
+      "REINFORCED": 5.06,
+      "BURIED": 16.783,
+      "POSITION": 3.935,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 8.255
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.035,
+      "LINE2": 13.142,
+      "LINE3": 40.284,
+      "THREAT": 193.899,
+      "FORK": 211.901,
+      "TEMPO": 1543.76,
+      "SECURE": 9.732,
+      "VULNERABLE": -10.372,
+      "PIN": -56.609,
+      "REINFORCED": 18.146,
+      "BURIED": 13.246,
+      "POSITION": 3.491,
+      "RESERVE_L": 22.824,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.101,
+      "LINE2": 12.509,
+      "LINE3": 40.284,
+      "THREAT": 238.517,
+      "FORK": 247.263,
+      "TEMPO": 1332.257,
+      "SECURE": 8.522,
+      "VULNERABLE": -22.427,
+      "PIN": -42.666,
+      "REINFORCED": 16.981,
+      "BURIED": 17.189,
+      "POSITION": 3.839,
+      "RESERVE_L": 24.762,
+      "RESERVE_M": 10.104
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 15.266,
+      "LINE3": 35.215,
+      "THREAT": 234.692,
+      "FORK": 196.076,
+      "TEMPO": 1632.774,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -77.432,
+      "REINFORCED": 15.901,
+      "BURIED": 17.315,
+      "POSITION": 3.979,
+      "RESERVE_L": 19.467,
+      "RESERVE_M": 9.99
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 1.434,
+      "LINE2": 13.234,
+      "LINE3": 40.266,
+      "THREAT": 223.469,
+      "FORK": 144.719,
+      "TEMPO": 1420.793,
+      "SECURE": 10.47,
+      "VULNERABLE": -27.867,
+      "PIN": -62.738,
+      "REINFORCED": 16.245,
+      "BURIED": 15.098,
+      "POSITION": 3.839,
+      "RESERVE_L": 20.501,
+      "RESERVE_M": 11.837
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.059,
+      "LINE2": 13.142,
+      "LINE3": 40.284,
+      "THREAT": 236.448,
+      "FORK": 126.28,
+      "TEMPO": 1420.793,
+      "SECURE": 7.985,
+      "VULNERABLE": -22.169,
+      "PIN": -42.666,
+      "REINFORCED": 16.694,
+      "BURIED": 13.246,
+      "POSITION": 3.839,
+      "RESERVE_L": 22.269,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 6.987,
+      "LINE3": 40.582,
+      "THREAT": 236.448,
+      "FORK": 159.06,
+      "TEMPO": 1450.864,
+      "SECURE": 7.985,
+      "VULNERABLE": -26.275,
+      "PIN": -36.312,
+      "REINFORCED": 16.544,
+      "BURIED": 14.868,
+      "POSITION": 3.792,
+      "RESERVE_L": 22.269,
+      "RESERVE_M": 11.82
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 1.91,
+      "LINE2": 8.032,
+      "LINE3": 49.718,
+      "THREAT": 240.499,
+      "FORK": 131.567,
+      "TEMPO": 1013.728,
+      "SECURE": 8.539,
+      "VULNERABLE": -25.557,
+      "PIN": -83.178,
+      "REINFORCED": 16.717,
+      "BURIED": 17.072,
+      "POSITION": 3.621,
+      "RESERVE_L": 28.034,
+      "RESERVE_M": 10.494
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.28,
+      "LINE2": 4.776,
+      "LINE3": 41.681,
+      "THREAT": 234.692,
+      "FORK": 123.862,
+      "TEMPO": 1957.661,
+      "SECURE": 9.536,
+      "VULNERABLE": -19.823,
+      "PIN": -76.411,
+      "REINFORCED": 16.516,
+      "BURIED": 17.782,
+      "POSITION": 3.765,
+      "RESERVE_L": 27.121,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.165,
+      "LINE2": 23.858,
+      "LINE3": 44.296,
+      "THREAT": 158.629,
+      "FORK": 152.623,
+      "TEMPO": 507.686,
+      "SECURE": 10.985,
+      "VULNERABLE": -11.235,
+      "PIN": -72.269,
+      "REINFORCED": 15.29,
+      "BURIED": 16.046,
+      "POSITION": 1.933,
+      "RESERVE_L": 18.79,
+      "RESERVE_M": 11.794
+     }
+    }
+   ]
+  },
+  {
+   "gen": 7,
+   "best_fitness": 0.6875,
+   "mean_fitness": 0.53515625,
+   "seeds": [
+    750537,
+    467279,
+    521577,
+    587988
+   ],
+   "slowest_move": 0.2693515999999363,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.0,
+    "LINE2": 8.378,
+    "LINE3": 41.006,
+    "THREAT": 229.611,
+    "FORK": 56.297,
+    "TEMPO": 1097.242,
+    "SECURE": 8.539,
+    "VULNERABLE": -16.951,
+    "PIN": -42.666,
+    "REINFORCED": 15.356,
+    "BURIED": 16.404,
+    "POSITION": 4.544,
+    "RESERVE_L": 28.055,
+    "RESERVE_M": 12.307
+   },
+   "population": [
+    {
+     "fitness": 0.6875,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 41.006,
+      "THREAT": 229.611,
+      "FORK": 56.297,
+      "TEMPO": 1097.242,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.356,
+      "BURIED": 16.404,
+      "POSITION": 4.544,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 12.307
+     }
+    },
+    {
+     "fitness": 0.6875,
+     "weights": {
+      "LINE1": 0.232,
+      "LINE2": 18.37,
+      "LINE3": 41.38,
+      "THREAT": 218.393,
+      "FORK": 238.526,
+      "TEMPO": 1671.922,
+      "SECURE": 6.383,
+      "VULNERABLE": -20.839,
+      "PIN": -76.117,
+      "REINFORCED": 5.06,
+      "BURIED": 16.783,
+      "POSITION": 4.265,
+      "RESERVE_L": 26.86,
+      "RESERVE_M": 12.399
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.105,
+      "LINE2": 14.96,
+      "LINE3": 41.38,
+      "THREAT": 238.344,
+      "FORK": 283.585,
+      "TEMPO": 1210.236,
+      "SECURE": 8.539,
+      "VULNERABLE": -20.839,
+      "PIN": -81.327,
+      "REINFORCED": 8.534,
+      "BURIED": 16.783,
+      "POSITION": 3.935,
+      "RESERVE_L": 24.209,
+      "RESERVE_M": 8.255
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.105,
+      "LINE2": 14.96,
+      "LINE3": 26.554,
+      "THREAT": 237.887,
+      "FORK": 241.584,
+      "TEMPO": 1047.494,
+      "SECURE": 8.539,
+      "VULNERABLE": -20.768,
+      "PIN": -42.666,
+      "REINFORCED": 16.295,
+      "BURIED": 16.404,
+      "POSITION": 3.935,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 11.77
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.586,
+      "LINE2": 13.142,
+      "LINE3": 21.178,
+      "THREAT": 234.692,
+      "FORK": 122.976,
+      "TEMPO": 1475.458,
+      "SECURE": 13.867,
+      "VULNERABLE": -17.228,
+      "PIN": -42.666,
+      "REINFORCED": 12.393,
+      "BURIED": 12.988,
+      "POSITION": 3.043,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 12.464
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.777,
+      "LINE2": 14.026,
+      "LINE3": 41.38,
+      "THREAT": 237.061,
+      "FORK": 283.585,
+      "TEMPO": 1433.343,
+      "SECURE": 7.576,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 7.429,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 7.371
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.059,
+      "LINE2": 9.73,
+      "LINE3": 17.533,
+      "THREAT": 234.723,
+      "FORK": 120.097,
+      "TEMPO": 1439.974,
+      "SECURE": 7.985,
+      "VULNERABLE": -22.169,
+      "PIN": -42.666,
+      "REINFORCED": 16.694,
+      "BURIED": 12.988,
+      "POSITION": 3.782,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.659,
+      "LINE2": 13.845,
+      "LINE3": 41.051,
+      "THREAT": 237.86,
+      "FORK": 245.337,
+      "TEMPO": 1104.417,
+      "SECURE": 2.825,
+      "VULNERABLE": -17.855,
+      "PIN": -43.061,
+      "REINFORCED": 16.295,
+      "BURIED": 20.0,
+      "POSITION": 3.952,
+      "RESERVE_L": 25.042,
+      "RESERVE_M": 12.464
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 16.131,
+      "LINE3": 41.006,
+      "THREAT": 195.265,
+      "FORK": 146.105,
+      "TEMPO": 1225.264,
+      "SECURE": 3.647,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 18.306,
+      "BURIED": 16.572,
+      "POSITION": 3.219,
+      "RESERVE_L": 28.516,
+      "RESERVE_M": 11.487
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 27.482,
+      "THREAT": 234.7,
+      "FORK": 120.097,
+      "TEMPO": 1446.28,
+      "SECURE": 7.985,
+      "VULNERABLE": -19.67,
+      "PIN": -42.666,
+      "REINFORCED": 18.705,
+      "BURIED": 16.404,
+      "POSITION": 3.809,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.557,
+      "LINE2": 11.241,
+      "LINE3": 17.533,
+      "THREAT": 234.693,
+      "FORK": 120.751,
+      "TEMPO": 1204.039,
+      "SECURE": 8.539,
+      "VULNERABLE": -30.0,
+      "PIN": -42.666,
+      "REINFORCED": 16.66,
+      "BURIED": 18.73,
+      "POSITION": 3.782,
+      "RESERVE_L": 24.018,
+      "RESERVE_M": 9.919
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 1.232,
+      "LINE2": 13.234,
+      "LINE3": 40.37,
+      "THREAT": 221.272,
+      "FORK": 120.097,
+      "TEMPO": 1447.021,
+      "SECURE": 8.539,
+      "VULNERABLE": -29.85,
+      "PIN": -44.887,
+      "REINFORCED": 16.611,
+      "BURIED": 16.352,
+      "POSITION": 3.819,
+      "RESERVE_L": 25.972,
+      "RESERVE_M": 10.512
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.777,
+      "LINE2": 13.579,
+      "LINE3": 41.38,
+      "THREAT": 234.692,
+      "FORK": 201.619,
+      "TEMPO": 1123.368,
+      "SECURE": 8.539,
+      "VULNERABLE": -17.182,
+      "PIN": -76.566,
+      "REINFORCED": 9.653,
+      "BURIED": 16.783,
+      "POSITION": 4.815,
+      "RESERVE_L": 27.424,
+      "RESERVE_M": 8.9
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 44.652,
+      "THREAT": 216.992,
+      "FORK": 137.479,
+      "TEMPO": 1314.395,
+      "SECURE": 6.848,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.516,
+      "BURIED": 18.323,
+      "POSITION": 3.219,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 12.778
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.036,
+      "LINE2": 10.045,
+      "LINE3": 21.808,
+      "THREAT": 238.265,
+      "FORK": 264.161,
+      "TEMPO": 1405.591,
+      "SECURE": 8.539,
+      "VULNERABLE": -20.839,
+      "PIN": -77.415,
+      "REINFORCED": 0.0,
+      "BURIED": 17.315,
+      "POSITION": 3.979,
+      "RESERVE_L": 19.467,
+      "RESERVE_M": 9.99
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 4.776,
+      "LINE3": 41.006,
+      "THREAT": 234.692,
+      "FORK": 120.097,
+      "TEMPO": 1447.635,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.906,
+      "BURIED": 16.404,
+      "POSITION": 3.765,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 11.427
+     }
+    }
+   ]
+  },
+  {
+   "gen": 8,
+   "best_fitness": 0.75,
+   "mean_fitness": 0.48046875,
+   "seeds": [
+    974997,
+    628038,
+    136394,
+    736705
+   ],
+   "slowest_move": 0.2414226000000781,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.544,
+    "LINE2": 12.555,
+    "LINE3": 41.38,
+    "THREAT": 235.878,
+    "FORK": 228.376,
+    "TEMPO": 1208.094,
+    "SECURE": 5.209,
+    "VULNERABLE": -24.398,
+    "PIN": -34.919,
+    "REINFORCED": 8.534,
+    "BURIED": 18.417,
+    "POSITION": 2.637,
+    "RESERVE_L": 24.209,
+    "RESERVE_M": 9.432
+   },
+   "population": [
+    {
+     "fitness": 0.75,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 12.555,
+      "LINE3": 41.38,
+      "THREAT": 235.878,
+      "FORK": 228.376,
+      "TEMPO": 1208.094,
+      "SECURE": 5.209,
+      "VULNERABLE": -24.398,
+      "PIN": -34.919,
+      "REINFORCED": 8.534,
+      "BURIED": 18.417,
+      "POSITION": 2.637,
+      "RESERVE_L": 24.209,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 60.213,
+      "TEMPO": 1357.404,
+      "SECURE": 13.867,
+      "VULNERABLE": -17.228,
+      "PIN": -42.666,
+      "REINFORCED": 15.588,
+      "BURIED": 14.193,
+      "POSITION": 3.917,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 12.434
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.232,
+      "LINE2": 18.37,
+      "LINE3": 53.799,
+      "THREAT": 230.342,
+      "FORK": 194.727,
+      "TEMPO": 1545.949,
+      "SECURE": 12.782,
+      "VULNERABLE": -17.228,
+      "PIN": -42.666,
+      "REINFORCED": 11.433,
+      "BURIED": 15.74,
+      "POSITION": 4.008,
+      "RESERVE_L": 27.15,
+      "RESERVE_M": 12.439
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.777,
+      "LINE2": 25.633,
+      "LINE3": 41.38,
+      "THREAT": 237.061,
+      "FORK": 283.585,
+      "TEMPO": 1433.343,
+      "SECURE": 7.576,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 7.429,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 7.371
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.61,
+      "LINE2": 8.378,
+      "LINE3": 41.321,
+      "THREAT": 229.611,
+      "FORK": 238.526,
+      "TEMPO": 1161.659,
+      "SECURE": 8.539,
+      "VULNERABLE": -17.621,
+      "PIN": -61.499,
+      "REINFORCED": 14.907,
+      "BURIED": 16.404,
+      "POSITION": 4.539,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 14.924
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 41.006,
+      "THREAT": 229.611,
+      "FORK": 56.297,
+      "TEMPO": 1097.242,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.356,
+      "BURIED": 16.404,
+      "POSITION": 4.544,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 12.307
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.232,
+      "LINE2": 18.37,
+      "LINE3": 41.38,
+      "THREAT": 218.393,
+      "FORK": 238.526,
+      "TEMPO": 1671.922,
+      "SECURE": 6.383,
+      "VULNERABLE": -20.839,
+      "PIN": -76.117,
+      "REINFORCED": 5.06,
+      "BURIED": 16.342,
+      "POSITION": 4.265,
+      "RESERVE_L": 26.86,
+      "RESERVE_M": 12.399
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 41.006,
+      "THREAT": 229.611,
+      "FORK": 56.297,
+      "TEMPO": 1097.242,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -50.468,
+      "REINFORCED": 15.356,
+      "BURIED": 16.404,
+      "POSITION": 4.544,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 12.307
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.777,
+      "LINE2": 14.942,
+      "LINE3": 36.896,
+      "THREAT": 238.144,
+      "FORK": 241.584,
+      "TEMPO": 1099.382,
+      "SECURE": 8.188,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 16.295,
+      "BURIED": 16.535,
+      "POSITION": 3.401,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 6.497
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.647,
+      "LINE2": 13.755,
+      "LINE3": 41.38,
+      "THREAT": 236.23,
+      "FORK": 283.585,
+      "TEMPO": 1464.971,
+      "SECURE": 11.59,
+      "VULNERABLE": -16.951,
+      "PIN": -46.336,
+      "REINFORCED": 7.429,
+      "BURIED": 16.568,
+      "POSITION": 3.043,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 5.886
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.238,
+      "LINE2": 14.046,
+      "LINE3": 34.468,
+      "THREAT": 236.976,
+      "FORK": 122.976,
+      "TEMPO": 1300.638,
+      "SECURE": 13.867,
+      "VULNERABLE": -23.966,
+      "PIN": -70.153,
+      "REINFORCED": 8.534,
+      "BURIED": 13.097,
+      "POSITION": 3.043,
+      "RESERVE_L": 27.517,
+      "RESERVE_M": 12.464
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.11,
+      "LINE2": 13.597,
+      "LINE3": 41.293,
+      "THREAT": 218.393,
+      "FORK": 135.703,
+      "TEMPO": 1671.922,
+      "SECURE": 8.77,
+      "VULNERABLE": -19.611,
+      "PIN": -51.029,
+      "REINFORCED": 2.614,
+      "BURIED": 16.405,
+      "POSITION": 4.544,
+      "RESERVE_L": 27.713,
+      "RESERVE_M": 12.321
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.232,
+      "LINE2": 18.37,
+      "LINE3": 41.38,
+      "THREAT": 218.393,
+      "FORK": 238.526,
+      "TEMPO": 1671.922,
+      "SECURE": 6.383,
+      "VULNERABLE": -20.839,
+      "PIN": -76.117,
+      "REINFORCED": 5.06,
+      "BURIED": 16.783,
+      "POSITION": 4.265,
+      "RESERVE_L": 26.86,
+      "RESERVE_M": 12.399
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.147,
+      "LINE2": 5.261,
+      "LINE3": 41.324,
+      "THREAT": 253.699,
+      "FORK": 238.526,
+      "TEMPO": 1199.271,
+      "SECURE": 6.383,
+      "VULNERABLE": -18.471,
+      "PIN": -68.336,
+      "REINFORCED": 15.356,
+      "BURIED": 16.404,
+      "POSITION": 4.476,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 13.192
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.417,
+      "LINE2": 18.37,
+      "LINE3": 40.986,
+      "THREAT": 233.51,
+      "FORK": 238.526,
+      "TEMPO": 1475.458,
+      "SECURE": 8.669,
+      "VULNERABLE": -17.228,
+      "PIN": -52.331,
+      "REINFORCED": 5.06,
+      "BURIED": 12.988,
+      "POSITION": 3.318,
+      "RESERVE_L": 29.399,
+      "RESERVE_M": 12.464
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.105,
+      "LINE2": 8.378,
+      "LINE3": 41.351,
+      "THREAT": 238.344,
+      "FORK": 118.553,
+      "TEMPO": 677.668,
+      "SECURE": 8.539,
+      "VULNERABLE": -18.567,
+      "PIN": -64.198,
+      "REINFORCED": 15.356,
+      "BURIED": 16.451,
+      "POSITION": 4.503,
+      "RESERVE_L": 24.209,
+      "RESERVE_M": 8.255
+     }
+    }
+   ]
+  },
+  {
+   "gen": 9,
+   "best_fitness": 0.6875,
+   "mean_fitness": 0.53125,
+   "seeds": [
+    798491,
+    786607,
+    888962,
+    993008
+   ],
+   "slowest_move": 0.24244249999992462,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.343,
+    "LINE2": 25.633,
+    "LINE3": 21.178,
+    "THREAT": 300.0,
+    "FORK": 60.213,
+    "TEMPO": 1357.404,
+    "SECURE": 8.252,
+    "VULNERABLE": -17.228,
+    "PIN": -36.752,
+    "REINFORCED": 10.5,
+    "BURIED": 16.738,
+    "POSITION": 3.334,
+    "RESERVE_L": 21.701,
+    "RESERVE_M": 8.157
+   },
+   "population": [
+    {
+     "fitness": 0.6875,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 25.633,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 60.213,
+      "TEMPO": 1357.404,
+      "SECURE": 8.252,
+      "VULNERABLE": -17.228,
+      "PIN": -36.752,
+      "REINFORCED": 10.5,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.157
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 19.429,
+      "LINE3": 41.38,
+      "THREAT": 235.878,
+      "FORK": 272.719,
+      "TEMPO": 1208.094,
+      "SECURE": 7.039,
+      "VULNERABLE": -19.189,
+      "PIN": -71.637,
+      "REINFORCED": 8.336,
+      "BURIED": 18.118,
+      "POSITION": 2.944,
+      "RESERVE_L": 23.364,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 25.633,
+      "LINE3": 40.154,
+      "THREAT": 237.061,
+      "FORK": 283.585,
+      "TEMPO": 1433.343,
+      "SECURE": 7.576,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 7.429,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 7.371
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 60.213,
+      "TEMPO": 1357.404,
+      "SECURE": 13.867,
+      "VULNERABLE": -17.228,
+      "PIN": -42.666,
+      "REINFORCED": 15.588,
+      "BURIED": 14.193,
+      "POSITION": 3.917,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 12.434
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.513,
+      "LINE2": 18.37,
+      "LINE3": 53.799,
+      "THREAT": 230.342,
+      "FORK": 196.017,
+      "TEMPO": 1288.13,
+      "SECURE": 5.083,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 16.295,
+      "BURIED": 16.49,
+      "POSITION": 3.401,
+      "RESERVE_L": 23.176,
+      "RESERVE_M": 12.439
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 12.555,
+      "LINE3": 41.38,
+      "THREAT": 235.878,
+      "FORK": 228.376,
+      "TEMPO": 1208.094,
+      "SECURE": 5.209,
+      "VULNERABLE": -24.398,
+      "PIN": -34.919,
+      "REINFORCED": 8.534,
+      "BURIED": 18.417,
+      "POSITION": 2.637,
+      "RESERVE_L": 24.209,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.553,
+      "LINE2": 11.028,
+      "LINE3": 41.329,
+      "THREAT": 235.878,
+      "FORK": 272.833,
+      "TEMPO": 1133.164,
+      "SECURE": 6.987,
+      "VULNERABLE": -24.398,
+      "PIN": -49.963,
+      "REINFORCED": 14.907,
+      "BURIED": 16.43,
+      "POSITION": 2.637,
+      "RESERVE_L": 26.581,
+      "RESERVE_M": 14.924
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.266,
+      "LINE2": 8.378,
+      "LINE3": 4.26,
+      "THREAT": 229.611,
+      "FORK": 124.222,
+      "TEMPO": 1118.404,
+      "SECURE": 8.539,
+      "VULNERABLE": -16.951,
+      "PIN": -61.833,
+      "REINFORCED": 15.203,
+      "BURIED": 18.397,
+      "POSITION": 4.544,
+      "RESERVE_L": 29.446,
+      "RESERVE_M": 14.924
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.61,
+      "LINE2": 8.826,
+      "LINE3": 60.82,
+      "THREAT": 228.542,
+      "FORK": 123.54,
+      "TEMPO": 1161.659,
+      "SECURE": 6.794,
+      "VULNERABLE": -18.457,
+      "PIN": -70.5,
+      "REINFORCED": 18.655,
+      "BURIED": 16.404,
+      "POSITION": 4.431,
+      "RESERVE_L": 28.592,
+      "RESERVE_M": 12.399
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 29.38,
+      "THREAT": 275.683,
+      "FORK": 0.0,
+      "TEMPO": 1178.269,
+      "SECURE": 16.441,
+      "VULNERABLE": -17.228,
+      "PIN": -42.666,
+      "REINFORCED": 15.472,
+      "BURIED": 15.873,
+      "POSITION": 4.313,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 12.388
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.434,
+      "LINE2": 8.378,
+      "LINE3": 31.423,
+      "THREAT": 257.298,
+      "FORK": 215.319,
+      "TEMPO": 1196.123,
+      "SECURE": 11.561,
+      "VULNERABLE": -17.384,
+      "PIN": -50.684,
+      "REINFORCED": 14.907,
+      "BURIED": 17.185,
+      "POSITION": 4.146,
+      "RESERVE_L": 30.0,
+      "RESERVE_M": 12.789
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.172,
+      "LINE2": 14.046,
+      "LINE3": 35.792,
+      "THREAT": 233.073,
+      "FORK": 117.058,
+      "TEMPO": 1300.638,
+      "SECURE": 14.459,
+      "VULNERABLE": -16.951,
+      "PIN": -70.153,
+      "REINFORCED": 8.534,
+      "BURIED": 16.404,
+      "POSITION": 3.1,
+      "RESERVE_L": 28.055,
+      "RESERVE_M": 12.461
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.463,
+      "LINE2": 12.085,
+      "LINE3": 41.189,
+      "THREAT": 290.459,
+      "FORK": 84.473,
+      "TEMPO": 1208.094,
+      "SECURE": 6.478,
+      "VULNERABLE": -18.335,
+      "PIN": -18.985,
+      "REINFORCED": 15.356,
+      "BURIED": 16.404,
+      "POSITION": 4.439,
+      "RESERVE_L": 26.996,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 8.378,
+      "LINE3": 21.178,
+      "THREAT": 229.611,
+      "FORK": 58.676,
+      "TEMPO": 1178.943,
+      "SECURE": 11.996,
+      "VULNERABLE": -17.228,
+      "PIN": -50.076,
+      "REINFORCED": 15.588,
+      "BURIED": 16.404,
+      "POSITION": 4.831,
+      "RESERVE_L": 29.003,
+      "RESERVE_M": 12.252
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 24.737,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 272.802,
+      "TEMPO": 1420.179,
+      "SECURE": 7.576,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 15.432,
+      "BURIED": 11.891,
+      "POSITION": 3.201,
+      "RESERVE_L": 18.91,
+      "RESERVE_M": 10.268
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 1.001,
+      "LINE3": 41.38,
+      "THREAT": 269.8,
+      "FORK": 218.071,
+      "TEMPO": 1236.3,
+      "SECURE": 6.369,
+      "VULNERABLE": -21.853,
+      "PIN": -42.666,
+      "REINFORCED": 14.898,
+      "BURIED": 18.417,
+      "POSITION": 2.637,
+      "RESERVE_L": 29.237,
+      "RESERVE_M": 12.434
+     }
+    }
+   ]
+  },
+  {
+   "gen": 10,
+   "best_fitness": 0.625,
+   "mean_fitness": 0.484375,
+   "seeds": [
+    228575,
+    589047,
+    311279,
+    882960
+   ],
+   "slowest_move": 0.25014610000016546,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.343,
+    "LINE2": 25.633,
+    "LINE3": 36.078,
+    "THREAT": 252.645,
+    "FORK": 129.7,
+    "TEMPO": 1378.851,
+    "SECURE": 8.026,
+    "VULNERABLE": -17.164,
+    "PIN": -15.425,
+    "REINFORCED": 8.784,
+    "BURIED": 14.855,
+    "POSITION": 3.334,
+    "RESERVE_L": 21.701,
+    "RESERVE_M": 10.163
+   },
+   "population": [
+    {
+     "fitness": 0.625,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 25.633,
+      "LINE3": 36.078,
+      "THREAT": 252.645,
+      "FORK": 129.7,
+      "TEMPO": 1378.851,
+      "SECURE": 8.026,
+      "VULNERABLE": -17.164,
+      "PIN": -15.425,
+      "REINFORCED": 8.784,
+      "BURIED": 14.855,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 10.163
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 21.898,
+      "LINE3": 25.291,
+      "THREAT": 233.073,
+      "FORK": 88.627,
+      "TEMPO": 1318.844,
+      "SECURE": 12.941,
+      "VULNERABLE": -17.06,
+      "PIN": -52.034,
+      "REINFORCED": 9.401,
+      "BURIED": 16.406,
+      "POSITION": 3.55,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 9.203
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.152,
+      "LINE2": 15.743,
+      "LINE3": 21.936,
+      "THREAT": 229.611,
+      "FORK": 236.336,
+      "TEMPO": 1133.164,
+      "SECURE": 7.922,
+      "VULNERABLE": -15.871,
+      "PIN": -50.073,
+      "REINFORCED": 14.907,
+      "BURIED": 16.418,
+      "POSITION": 4.831,
+      "RESERVE_L": 26.829,
+      "RESERVE_M": 14.924
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 25.633,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 60.213,
+      "TEMPO": 1357.404,
+      "SECURE": 8.252,
+      "VULNERABLE": -17.228,
+      "PIN": -36.752,
+      "REINFORCED": 10.5,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.157
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 19.429,
+      "LINE3": 41.38,
+      "THREAT": 235.878,
+      "FORK": 272.719,
+      "TEMPO": 1208.094,
+      "SECURE": 7.039,
+      "VULNERABLE": -19.189,
+      "PIN": -71.637,
+      "REINFORCED": 8.336,
+      "BURIED": 18.118,
+      "POSITION": 2.944,
+      "RESERVE_L": 23.364,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 19.429,
+      "LINE3": 21.178,
+      "THREAT": 238.323,
+      "FORK": 256.433,
+      "TEMPO": 454.999,
+      "SECURE": 12.633,
+      "VULNERABLE": -17.642,
+      "PIN": -52.852,
+      "REINFORCED": 8.439,
+      "BURIED": 16.778,
+      "POSITION": 3.091,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.157
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 24.782,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 63.631,
+      "TEMPO": 1420.179,
+      "SECURE": 4.221,
+      "VULNERABLE": -21.575,
+      "PIN": -42.666,
+      "REINFORCED": 10.622,
+      "BURIED": 16.205,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.014,
+      "RESERVE_M": 9.763
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 25.633,
+      "LINE3": 40.154,
+      "THREAT": 250.035,
+      "FORK": 283.585,
+      "TEMPO": 1014.832,
+      "SECURE": 7.576,
+      "VULNERABLE": -19.069,
+      "PIN": -42.666,
+      "REINFORCED": 4.808,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.3
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 24.737,
+      "LINE3": 30.315,
+      "THREAT": 300.0,
+      "FORK": 214.022,
+      "TEMPO": 1288.13,
+      "SECURE": 5.083,
+      "VULNERABLE": -16.951,
+      "PIN": -42.666,
+      "REINFORCED": 12.898,
+      "BURIED": 18.451,
+      "POSITION": 3.401,
+      "RESERVE_L": 23.176,
+      "RESERVE_M": 13.891
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 25.633,
+      "LINE3": 40.154,
+      "THREAT": 237.061,
+      "FORK": 126.274,
+      "TEMPO": 1395.396,
+      "SECURE": 7.747,
+      "VULNERABLE": -16.951,
+      "PIN": -36.752,
+      "REINFORCED": 9.745,
+      "BURIED": 16.738,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.056
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 9.188,
+      "LINE3": 41.189,
+      "THREAT": 254.774,
+      "FORK": 272.719,
+      "TEMPO": 1208.094,
+      "SECURE": 6.478,
+      "VULNERABLE": -18.699,
+      "PIN": -46.105,
+      "REINFORCED": 15.773,
+      "BURIED": 16.404,
+      "POSITION": 4.439,
+      "RESERVE_L": 26.996,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.172,
+      "LINE2": 19.429,
+      "LINE3": 41.38,
+      "THREAT": 226.674,
+      "FORK": 117.058,
+      "TEMPO": 1256.832,
+      "SECURE": 13.738,
+      "VULNERABLE": -17.019,
+      "PIN": -70.153,
+      "REINFORCED": 8.336,
+      "BURIED": 16.404,
+      "POSITION": 3.197,
+      "RESERVE_L": 29.552,
+      "RESERVE_M": 11.559
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 19.429,
+      "LINE3": 23.491,
+      "THREAT": 270.287,
+      "FORK": 60.213,
+      "TEMPO": 1726.059,
+      "SECURE": 8.11,
+      "VULNERABLE": -18.975,
+      "PIN": -36.752,
+      "REINFORCED": 8.336,
+      "BURIED": 16.738,
+      "POSITION": 3.232,
+      "RESERVE_L": 22.334,
+      "RESERVE_M": 8.63
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.521,
+      "LINE2": 19.429,
+      "LINE3": 41.38,
+      "THREAT": 235.878,
+      "FORK": 84.473,
+      "TEMPO": 1208.094,
+      "SECURE": 6.816,
+      "VULNERABLE": -18.824,
+      "PIN": -65.429,
+      "REINFORCED": 15.356,
+      "BURIED": 17.421,
+      "POSITION": 4.439,
+      "RESERVE_L": 25.02,
+      "RESERVE_M": 9.432
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.434,
+      "LINE2": 11.028,
+      "LINE3": 38.607,
+      "THREAT": 254.509,
+      "FORK": 235.891,
+      "TEMPO": 1195.02,
+      "SECURE": 6.987,
+      "VULNERABLE": -23.971,
+      "PIN": -50.302,
+      "REINFORCED": 14.907,
+      "BURIED": 17.185,
+      "POSITION": 3.74,
+      "RESERVE_L": 29.592,
+      "RESERVE_M": 13.839
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 19.429,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 272.756,
+      "TEMPO": 1237.684,
+      "SECURE": 7.576,
+      "VULNERABLE": -19.189,
+      "PIN": -71.637,
+      "REINFORCED": 11.563,
+      "BURIED": 13.013,
+      "POSITION": 3.201,
+      "RESERVE_L": 18.722,
+      "RESERVE_M": 10.268
+     }
+    }
+   ]
+  },
+  {
+   "gen": 11,
+   "best_fitness": 0.6875,
+   "mean_fitness": 0.4609375,
+   "seeds": [
+    964690,
+    583538,
+    210606,
+    138301
+   ],
+   "slowest_move": 0.2274741000001086,
+   "strikes": 0,
+   "best_weights": {
+    "LINE1": 0.152,
+    "LINE2": 15.743,
+    "LINE3": 21.936,
+    "THREAT": 229.611,
+    "FORK": 236.336,
+    "TEMPO": 1133.164,
+    "SECURE": 4.987,
+    "VULNERABLE": -15.871,
+    "PIN": -50.073,
+    "REINFORCED": 14.907,
+    "BURIED": 16.042,
+    "POSITION": 4.831,
+    "RESERVE_L": 26.829,
+    "RESERVE_M": 15.0
+   },
+   "population": [
+    {
+     "fitness": 0.6875,
+     "weights": {
+      "LINE1": 0.152,
+      "LINE2": 15.743,
+      "LINE3": 21.936,
+      "THREAT": 229.611,
+      "FORK": 236.336,
+      "TEMPO": 1133.164,
+      "SECURE": 4.987,
+      "VULNERABLE": -15.871,
+      "PIN": -50.073,
+      "REINFORCED": 14.907,
+      "BURIED": 16.042,
+      "POSITION": 4.831,
+      "RESERVE_L": 26.829,
+      "RESERVE_M": 15.0
+     }
+    },
+    {
+     "fitness": 0.5625,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 24.775,
+      "LINE3": 21.178,
+      "THREAT": 300.0,
+      "FORK": 63.631,
+      "TEMPO": 1388.551,
+      "SECURE": 5.083,
+      "VULNERABLE": -13.681,
+      "PIN": -42.666,
+      "REINFORCED": 6.961,
+      "BURIED": 16.643,
+      "POSITION": 3.401,
+      "RESERVE_L": 21.13,
+      "RESERVE_M": 13.891
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 25.633,
+      "LINE3": 36.078,
+      "THREAT": 252.645,
+      "FORK": 129.7,
+      "TEMPO": 1378.851,
+      "SECURE": 8.026,
+      "VULNERABLE": -17.164,
+      "PIN": -15.425,
+      "REINFORCED": 8.784,
+      "BURIED": 14.855,
+      "POSITION": 3.334,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 10.163
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.05,
+      "LINE2": 20.784,
+      "LINE3": 29.944,
+      "THREAT": 237.061,
+      "FORK": 126.274,
+      "TEMPO": 1400.387,
+      "SECURE": 7.863,
+      "VULNERABLE": -16.335,
+      "PIN": -47.391,
+      "REINFORCED": 9.209,
+      "BURIED": 18.671,
+      "POSITION": 4.805,
+      "RESERVE_L": 24.194,
+      "RESERVE_M": 15.0
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.249,
+      "LINE2": 20.733,
+      "LINE3": 21.743,
+      "THREAT": 236.93,
+      "FORK": 0.0,
+      "TEMPO": 1357.404,
+      "SECURE": 8.252,
+      "VULNERABLE": -17.06,
+      "PIN": -42.272,
+      "REINFORCED": 10.5,
+      "BURIED": 16.594,
+      "POSITION": 3.55,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.215
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 23.505,
+      "LINE3": 40.154,
+      "THREAT": 236.168,
+      "FORK": 131.71,
+      "TEMPO": 1299.517,
+      "SECURE": 7.273,
+      "VULNERABLE": -17.486,
+      "PIN": -36.752,
+      "REINFORCED": 8.588,
+      "BURIED": 16.828,
+      "POSITION": 3.289,
+      "RESERVE_L": 21.988,
+      "RESERVE_M": 8.056
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 15.743,
+      "LINE3": 21.936,
+      "THREAT": 229.611,
+      "FORK": 236.336,
+      "TEMPO": 1133.164,
+      "SECURE": 7.922,
+      "VULNERABLE": -15.871,
+      "PIN": -50.073,
+      "REINFORCED": 14.907,
+      "BURIED": 16.418,
+      "POSITION": 4.831,
+      "RESERVE_L": 26.829,
+      "RESERVE_M": 15.0
+     }
+    },
+    {
+     "fitness": 0.5,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 20.447,
+      "LINE3": 21.178,
+      "THREAT": 238.323,
+      "FORK": 256.433,
+      "TEMPO": 1141.222,
+      "SECURE": 12.11,
+      "VULNERABLE": -9.762,
+      "PIN": -53.438,
+      "REINFORCED": 8.439,
+      "BURIED": 16.778,
+      "POSITION": 3.334,
+      "RESERVE_L": 22.409,
+      "RESERVE_M": 8.157
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 21.898,
+      "LINE3": 25.291,
+      "THREAT": 233.073,
+      "FORK": 88.627,
+      "TEMPO": 1318.844,
+      "SECURE": 12.941,
+      "VULNERABLE": -17.06,
+      "PIN": -52.034,
+      "REINFORCED": 9.401,
+      "BURIED": 16.406,
+      "POSITION": 3.55,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 9.203
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.458,
+      "LINE2": 19.748,
+      "LINE3": 40.154,
+      "THREAT": 220.37,
+      "FORK": 279.571,
+      "TEMPO": 1055.081,
+      "SECURE": 7.039,
+      "VULNERABLE": -25.052,
+      "PIN": -71.637,
+      "REINFORCED": 1.837,
+      "BURIED": 16.738,
+      "POSITION": 3.012,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 8.821
+     }
+    },
+    {
+     "fitness": 0.4375,
+     "weights": {
+      "LINE1": 0.0,
+      "LINE2": 24.907,
+      "LINE3": 36.078,
+      "THREAT": 281.864,
+      "FORK": 117.58,
+      "TEMPO": 1420.179,
+      "SECURE": 4.221,
+      "VULNERABLE": -19.879,
+      "PIN": -20.256,
+      "REINFORCED": 10.622,
+      "BURIED": 14.855,
+      "POSITION": 3.107,
+      "RESERVE_L": 21.05,
+      "RESERVE_M": 9.781
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 21.898,
+      "LINE3": 38.163,
+      "THREAT": 260.0,
+      "FORK": 272.719,
+      "TEMPO": 1318.844,
+      "SECURE": 13.771,
+      "VULNERABLE": -15.946,
+      "PIN": -59.116,
+      "REINFORCED": 8.85,
+      "BURIED": 16.512,
+      "POSITION": 3.019,
+      "RESERVE_L": 22.761,
+      "RESERVE_M": 7.34
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.513,
+      "LINE2": 25.097,
+      "LINE3": 40.154,
+      "THREAT": 265.821,
+      "FORK": 195.345,
+      "TEMPO": 1180.925,
+      "SECURE": 4.221,
+      "VULNERABLE": -20.063,
+      "PIN": -42.666,
+      "REINFORCED": 10.258,
+      "BURIED": 16.732,
+      "POSITION": 4.165,
+      "RESERVE_L": 21.701,
+      "RESERVE_M": 9.763
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.544,
+      "LINE2": 20.032,
+      "LINE3": 27.438,
+      "THREAT": 268.222,
+      "FORK": 274.341,
+      "TEMPO": 1204.121,
+      "SECURE": 12.813,
+      "VULNERABLE": -19.162,
+      "PIN": -45.741,
+      "REINFORCED": 0.0,
+      "BURIED": 17.743,
+      "POSITION": 3.794,
+      "RESERVE_L": 23.364,
+      "RESERVE_M": 9.381
+     }
+    },
+    {
+     "fitness": 0.375,
+     "weights": {
+      "LINE1": 0.531,
+      "LINE2": 20.893,
+      "LINE3": 25.291,
+      "THREAT": 233.835,
+      "FORK": 88.627,
+      "TEMPO": 1450.071,
+      "SECURE": 7.039,
+      "VULNERABLE": -17.06,
+      "PIN": -52.034,
+      "REINFORCED": 9.401,
+      "BURIED": 17.433,
+      "POSITION": 1.508,
+      "RESERVE_L": 22.879,
+      "RESERVE_M": 9.203
+     }
+    },
+    {
+     "fitness": 0.3125,
+     "weights": {
+      "LINE1": 0.343,
+      "LINE2": 20.457,
+      "LINE3": 55.098,
+      "THREAT": 236.154,
+      "FORK": 260.525,
+      "TEMPO": 1249.372,
+      "SECURE": 16.096,
+      "VULNERABLE": -17.591,
+      "PIN": -52.704,
+      "REINFORCED": 8.439,
+      "BURIED": 16.406,
+      "POSITION": 2.614,
+      "RESERVE_L": 17.487,
+      "RESERVE_M": 8.639
+     }
+    }
+   ]
+  }
+ ],
+ "best_weights": {
+  "WIN": 100000,
+  "LOSS": -100000,
+  "LINE1": 0.152,
+  "LINE2": 15.743,
+  "LINE3": 21.936,
+  "THREAT": 229.611,
+  "FORK": 236.336,
+  "TEMPO": 1133.164,
+  "SECURE": 4.987,
+  "VULNERABLE": -15.871,
+  "PIN": -50.073,
+  "REINFORCED": 14.907,
+  "BURIED": 16.042,
+  "POSITION": 4.831,
+  "RESERVE_L": 26.829,
+  "RESERVE_M": 15.0
+ }
+}
