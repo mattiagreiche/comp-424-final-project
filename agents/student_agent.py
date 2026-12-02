@@ -164,30 +164,112 @@ def position_key(bb, res, player):
     return (key << 1) | (player - 1)
 
 
-# Evaluation (placeholder). Score is for `player`, the side to move;
-# keep it fast and far below WIN_THRESHOLD.
-LINE_WEIGHTS_TO_MOVE = (0, 1, 4, 40, 0)     # by own pieces in an open line
-LINE_WEIGHTS_WAITING = (0, 1, 4, 15, 0)     # opponent's lines
-LARGE_IN_RESERVE = 2                        # per large in reserve
+# Evaluation: Timmy's features and GA-tuned weights, computed on bitboards.
+# Score is for `player`, the side to move; keep it fast and far below WIN_THRESHOLD.
+WEIGHTS = {
+    "LINE1": 0.152, "LINE2": 15.743, "LINE3": 21.936,
+    "THREAT": 229.611, "FORK": 236.336, "TEMPO": 1133.164,
+    "SECURE": 4.987, "VULNERABLE": -15.871, "PIN": -50.073,
+    "REINFORCED": 14.907, "BURIED": 16.042, "POSITION": 4.831,
+    "RESERVE_L": 26.829, "RESERVE_M": 15.0,
+}
+CONTEMPT = 50.0          # a draw counts as -CONTEMPT for us, so we play on when ahead
+FEATURES = ("LINE1", "LINE2", "LINE3", "THREAT", "FORK", "SECURE", "VULNERABLE", "PIN",
+            "REINFORCED", "BURIED", "POSITION", "RESERVE_L", "RESERVE_M")
 
 
-def evaluate(bb, res, player, lines):
-    """Open lines by piece count, plus large pieces in reserve."""
+def _max_size(mask, top_s, top_m, top_l):
+    """Largest top-piece size among the cells of mask (-1 if none)."""
+    if mask & top_l:
+        return 2
+    if mask & top_m:
+        return 1
+    if mask & top_s:
+        return 0
+    return -1
+
+
+def _largest_reserve(res, k):
+    for s in (2, 1, 0):
+        if res[k + s]:
+            return s
+    return -1
+
+
+def _features(p, bb, res, ctx, top_p, top_q, top_s, top_m, top_l):
+    """Feature counts for player p, plus the number of squares where p wins next move."""
+    k, kq = (0, 3) if p == 1 else (3, 0)
+    sp, mp, lp, sq, mq, lq = bb[k], bb[k + 1], bb[k + 2], bb[kq], bb[kq + 1], bb[kq + 2]
+    any_m = mp | mq
+    # Piece directly under each of p's top pieces: p's own (reinforced) or q's.
+    reinforced = (top_p & top_l & (mp | (sp & ~any_m))) | (top_p & top_m & sp)
+    below_q = (top_p & top_l & (mq | (sq & ~any_m))) | (top_p & top_m & sq)
+    reserve_p = _largest_reserve(res, k)
+    q_cover = max(_largest_reserve(res, kq), _max_size(top_q, top_s, top_m, top_l))
+    if q_cover <= 0:
+        big_enough = FULL
+    elif q_cover == 1:
+        big_enough = top_m | top_l
+    else:
+        big_enough = top_l
+    line_cnt = [0, 0, 0, 0]
+    secure = 0
+    win_squares = 0
+    for m in ctx.lines:
+        mine = top_p & m
+        if not mine:
+            continue
+        n = mine.bit_count()
+        if not top_q & m:
+            line_cnt[n] += 1
+            if n >= 2:
+                secure += (mine & big_enough).bit_count()
+        if n == 3:
+            empty = m & ~mine
+            top = _max_size(empty, top_s, top_m, top_l)
+            best = max(reserve_p, _max_size((top_p & ~mine) | (mine & reinforced), top_s, top_m, top_l))
+            if best > top:
+                win_squares |= empty
+    threats = win_squares.bit_count()
+    vulnerable = (top_p & ~big_enough).bit_count()
+    buried = ((top_p & top_l & sq).bit_count() + (top_p & top_l & mq).bit_count()
+              + (top_p & top_m & sq).bit_count())
+    position = 0
+    pin = 0
+    cells = top_p
+    while cells:
+        bit = cells & -cells
+        cells ^= bit
+        i = bit.bit_length() - 1
+        position += ctx.viability[i]
+        if bit & below_q:
+            for m in ctx.lines_through[i]:
+                rest = m & ~bit
+                if top_q & rest == rest:
+                    pin += 1
+                    break
+    return (line_cnt[1], line_cnt[2], line_cnt[3], threats, 1 if threats >= 2 else 0, secure,
+            vulnerable, pin, reinforced.bit_count(), buried, position, res[k + 2], res[k + 1]), threats
+
+
+def evaluate(bb, res, player, ctx):
+    s1, m1, l1, s2, m2, l2 = bb
+    top_l = l1 | l2
+    any_ml = m1 | m2 | top_l
+    top_m = any_ml & ~top_l
+    top_s = (s1 | s2) & ~any_ml
     top1, top2 = top_masks(bb)
     if player == 1:
-        mine, theirs, k_me, k_opp = top1, top2, 0, 3
+        tp, tq = top1, top2
     else:
-        mine, theirs, k_me, k_opp = top2, top1, 3, 0
-    score = 0
-    for m in lines:
-        a = mine & m
-        b = theirs & m
-        if a:                             # mixed lines are dead
-            if not b:
-                score += LINE_WEIGHTS_TO_MOVE[a.bit_count()]
-        elif b:
-            score -= LINE_WEIGHTS_WAITING[b.bit_count()]
-    score += LARGE_IN_RESERVE * (res[k_me + 2] - res[k_opp + 2])
+        tp, tq = top2, top1
+    fp, threats_p = _features(player, bb, res, ctx, tp, tq, top_s, top_m, top_l)
+    fq, _ = _features(3 - player, bb, res, ctx, tq, tp, top_s, top_m, top_l)
+    score = 0.0
+    for w, a, b in zip(ctx.w, fp, fq):
+        score += w * (a - b)
+    if threats_p:
+        score += ctx.tempo
     return score
 
 
@@ -202,6 +284,9 @@ class StudentAgent(Agent):
         self.history = [0] * (2 * 2048)   # history heuristic
         self.stats = []                   # (ply, depth, nodes, time, score)
         self.killers = [[None, None] for _ in range(MAX_SEARCH_DEPTH + 2)]   # 2 per depth
+        self.game_seen = {}               # position -> times seen this game
+        self.w = tuple(WEIGHTS[f] for f in FEATURES)   # eval weights, in FEATURES order
+        self.tempo = WEIGHTS["TEMPO"]
 
     def step(self, board, reserves, player, opponent):
         """Search the position and return a legal Move."""
@@ -212,6 +297,11 @@ class StudentAgent(Agent):
         bb, res, obs = to_bitboards(board, reserves)
         self.obs = obs
         self.lines = winning_masks(constants.WIN_LENGTH, obs)
+        self.lines_through = [[m for m in self.lines if m >> i & 1] for i in range(16)]
+        self.viability = [len(ls) for ls in self.lines_through]
+        self.me = player
+        key = position_key(bb, res, player)                  # repetition count for this game
+        self.game_seen[key] = self.game_seen.get(key, 0) + 1
         # Our k-th call is ply 2k (P1) or 2k + 1 (P2).
         root_ply = 2 * self.calls + (player - 1)
         self.calls += 1
@@ -235,6 +325,11 @@ class StudentAgent(Agent):
             legal = get_valid_moves(board, reserves, player, self.allow_moves)
             move = legal[0] if legal else None
 
+        if best_mv is not None:                         # record the position after our move
+            apply_move(bb, res, player, best_mv)
+            key = position_key(bb, res, 3 - player)
+            self.game_seen[key] = self.game_seen.get(key, 0) + 1
+            undo_move(bb, res, player, best_mv)
         elapsed = time.perf_counter() - start
         self.stats.append((root_ply, depth, self.nodes, round(elapsed, 3), score))
         return move
@@ -264,6 +359,10 @@ class StudentAgent(Agent):
         best_score, best_mv = -INF, moves[0]
         for mv in moves:
             score = self.score_move(bb, res, player, mv, depth, alpha, beta, root_ply, 0)
+            if abs(score) < WIN_THRESHOLD:     # repeating a position makes no progress
+                apply_move(bb, res, player, mv)
+                score -= CONTEMPT * self.game_seen.get(position_key(bb, res, 3 - player), 0)
+                undo_move(bb, res, player, mv)
             if score > best_score:
                 best_score, best_mv = score, mv
                 if score > alpha:
@@ -279,7 +378,7 @@ class StudentAgent(Agent):
         elif w:
             value = -(WIN - dist)              # uncovered opponent line
         elif ply + 1 >= self.max_plies:
-            value = 0                          # ply-cap draw
+            value = -CONTEMPT if player == self.me else CONTEMPT   # ply-cap draw
         else:
             value = -self.negamax(bb, res, 3 - player, depth - 1, -beta, -alpha, ply + 1, dist + 1)
         undo_move(bb, res, player, mv)
@@ -292,7 +391,7 @@ class StudentAgent(Agent):
         if not (self.nodes & CHECK_EVERY) and time.perf_counter() > self.deadline:
             raise _OutOfTime
         if depth == 0:                         # leaf: evaluate
-            return evaluate(bb, res, player, self.lines)
+            return evaluate(bb, res, player, self)
 
         # Transposition table (off near the ply cap, where values depend on ply).
         use_tt = ply + depth < self.max_plies
@@ -323,7 +422,7 @@ class StudentAgent(Agent):
                 return -(WIN - dist)           # no moves: loss
             # moves off: pass, or draw if both are stuck
             if not generate_moves(bb, res, self.obs, 3 - player, False):
-                return 0
+                return -CONTEMPT if player == self.me else CONTEMPT
             return -self.negamax(bb, res, 3 - player, depth - 1, -beta, -alpha, ply + 1, dist + 1)
 
         # Ordering: TT move, killers, then history.
