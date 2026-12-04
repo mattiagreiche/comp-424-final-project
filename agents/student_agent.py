@@ -314,7 +314,8 @@ class StudentAgent(Agent):
 
         best_mv = None
         try:                                            # a crash must not cost a strike
-            best_mv, depth, score = self.iterative_deepening(bb, res, player, root_ply)
+            # A timeout can interrupt an undo. Keep the root position for repetition tracking.
+            best_mv, depth, score = self.iterative_deepening(bb.copy(), res.copy(), player, root_ply)
         except Exception:
             best_mv = None
             depth, score = 0, 0
@@ -394,7 +395,8 @@ class StudentAgent(Agent):
             return evaluate(bb, res, player, self)
 
         # Transposition table (off near the ply cap, where values depend on ply).
-        use_tt = ply + depth < self.max_plies
+        remaining = self.max_plies - ply
+        use_tt = depth < remaining
         tt_move = None
         key = 0
         if use_tt:
@@ -402,7 +404,10 @@ class StudentAgent(Agent):
             entry = self.tt.get(key)
             if entry is not None:
                 e_depth, e_flag, e_value, tt_move = entry
-                if e_depth >= depth:
+                # A cached score may come from a deeper search than this call requests.
+                if depth <= e_depth < remaining and (
+                    abs(e_value) < WIN_THRESHOLD or WIN - abs(e_value) < remaining
+                ):
                     # win scores are stored relative to this node
                     if e_value >= WIN_THRESHOLD:
                         e_value -= dist
